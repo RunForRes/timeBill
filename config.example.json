@@ -1,0 +1,12 @@
+{
+  "leisure_apps": ["YouTube", "Netflix", "Bilibili", "Twitter", "Instagram", "Reddit", "TikTok", "WeChat"],
+  "leisure_domains": ["youtube.com", "twitter.com", "reddit.com", "bilibili.com", "instagram.com", "tiktok.com", "weibo.com"],
+  "work_apps": ["Xcode", "VS Code", "Visual Studio Code", "Terminal", "PyCharm", "IntelliJ IDEA", "iTerm2"],
+  "max_daily_notifications": 3,
+  "cooldown_minutes": 60,
+  "cooldown_dismissed_minutes": 120,
+  "work_threshold_minutes": 30,
+  "poll_interval_seconds": 12,
+  "claude_api_key_env": "ANTHROPIC_API_KEY",
+  "data_dir": "~/.timebill/data/"
+}
